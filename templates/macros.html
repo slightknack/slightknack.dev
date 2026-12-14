@@ -7,6 +7,25 @@
 </a>
 {% endmacro artbit %}
 
+{% macro published(date) %}
+{{ date }}<script>
+{
+    const published = new Date("{{ date | date(format='%Y-%m-%d') }}");
+    const today = new Date();
+    const thisYear = today.getUTCFullYear();
+
+    const yearsApart = thisYear - published.getUTCFullYear();
+    const anniversary = Date.UTC(thisYear, published.getUTCMonth(), published.getUTCDate());
+    const years = today.getTime() < anniversary ? yearsApart - 1 : yearsApart;
+
+    if (years >= 1) {
+        const age = years === 1 ? "a year" : `${years} years`;
+        document.currentScript.before(` · over ${age} old`);
+    }
+}
+</script>
+{% endmacro published %}
+
 {% macro extranav() %}
 <li class="pill">
     <a class="tag" href="/aerocode.html">Aerocode ↬</a>
