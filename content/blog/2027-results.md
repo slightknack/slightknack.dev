@@ -149,7 +149,7 @@ With respect to games and graphics, real-time raytracing will become the norm. A
 
 </div>
 
-Yeah, technology has continued to advance. There are some really beautiful games these days. Notably, many Nintendo titles use PBR techniques to render stylized scenes (Oddessy, Tears of the Kingdom, Mario Kart World). One cool article to read is [Teardown Frame Teardown](https://acko.net/blog/teardown-frame-teardown/). Teardown is a voxel-based physics game with photo-based rendering (PBR). I'm not really up-to-date here, as I don't own or play video games anymore <span class=aside>except when back at home and hanging out with my younger brother</span>.
+Yeah, technology has continued to advance. There are some really beautiful games these days. Notably, many Nintendo titles use PBR techniques to render stylized scenes (Oddessy, Tears of the Kingdom, Mario Kart World). One cool article to read is [Teardown Frame Teardown](https://acko.net/blog/teardown-frame-teardown/). Teardown is a voxel-based physics game with photo-based rendering (PBR). I'm not really up-to-date here, as I don't own or play video games anymore<span class=aside>except when back at home and hanging out with my younger brother</span>.
 
 <div class=boxed>
 
