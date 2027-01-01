@@ -27,7 +27,7 @@ In 2022, I made six predictions about technologies I was interested in. Today, I
 
 # Copilot & co.
 
-I wrote my predictions before ChatGPT was released on November 30, 2022. I think there were some AI code completion tools, like Kite and Tabnine and GitHub Copilot. Cursor wouldn't launch until over a year later, in March 2023. In January 2022 I wrote (epmhasis added):
+I wrote my predictions before ChatGPT was released on November 30, 2022. I think there were some AI code completion tools, like Kite and Tabnine and GitHub Copilot. Cursor wouldn't launch until over a year later, in March 2023. In January 2022 I wrote (emphasis added):
 
 <div class=boxed>
 
