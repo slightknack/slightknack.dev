@@ -37,7 +37,7 @@ First things first, although I strongly dislike (and don't use) copilot, **I thi
 
 This, for better or worse, has certainly come to pass. In the past five years, we've seen Cursor, Claude Code, Codex, [Pi](https://earendil.com/posts/pi-1-0/), OpenCode, [Delta](https://zed.dev/blog/introducing-delta), and a ream of other harnesses come to dominate the way the vast majority of the way code is written. 
 
-My dislike for these tools at the time largely had to do with the low code quality and the problem of not understanding whether the slop was correct. In practice, it took longer to generate and review the code than it would just to write it.
+My dislike for these tools as they were released largely had to do with the low code quality and the problem of not understanding whether the slop was correct. In practice, it took longer to generate and review the code than it would just to write it.
 
 Around say Opus 4.5 or so, I think the cost calculus started tilting in the other direction. I've learned a lot about how to maintain the quality of code I don't write, and to develop an understanding of the system as I build it with AI tools. I've moved towards authoring code primarily through writing specifications, invariants, tests, examples, and visual designs, while using AI tools to do the implementation work. <span class=aside>I believe that the tools we use to write code in 5 years will be unrecognizable. Something like a live, responsive, generated UI, with collaboration and many editing modalities for humans, on top of a system that manages many threads of work while updating the code and deploying it continuously.</span>
 
