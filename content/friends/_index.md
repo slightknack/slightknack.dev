@@ -10,7 +10,7 @@ artbit = "6_corner.png"
 
 Here is a (nonexhaustive) list of friends who I know IRL that keep a personal website or blog. Check out their work!
 
-- [Raúl Hernández](https://spaceface.dev). Got me into programming.
+- [Raúl Hernández](https://spaceface.dev). Got me into linux.
 - [Ben Siraphob](https://siraben.dev/). Convinced me to try NixOS.
 - [Uzay Girit](https://uzpg.me/). Incredible conversationalist.
 - [Nils André](https://www.nilsand.re/). One of the few people out there who *gets* how computers work.
