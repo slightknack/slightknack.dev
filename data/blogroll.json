@@ -673,59 +673,5 @@
     "date": "2022-09-09T14:05:00+00:00",
     "site": "https://evanmiller.org/",
     "domain": "evanmiller.org"
-  },
-  {
-    "blog": "Gwern",
-    "feed": "https://gwern.substack.com/feed",
-    "title": "May 2021 Gwern.net Newsletter",
-    "url": "https://gwern.substack.com/p/may-2021-gwernnet-newsletter",
-    "date": "2021-06-11T14:16:22+00:00",
-    "site": "https://gwern.net/",
-    "domain": "gwern.net"
-  },
-  {
-    "blog": "Gwern",
-    "feed": "https://gwern.substack.com/feed",
-    "title": "April 2021 newsletter",
-    "url": "https://gwern.substack.com/p/april-2021-newsletter",
-    "date": "2021-06-03T15:45:24+00:00",
-    "site": "https://gwern.net/",
-    "domain": "gwern.net"
-  },
-  {
-    "blog": "Gwern",
-    "feed": "https://gwern.substack.com/feed",
-    "title": "March 2021 Gwern.net Newsletter",
-    "url": "https://gwern.substack.com/p/march-2021-gwernnet-newsletter",
-    "date": "2021-04-06T15:31:01+00:00",
-    "site": "https://gwern.net/",
-    "domain": "gwern.net"
-  },
-  {
-    "blog": "Casey Muratori",
-    "feed": "https://caseymuratori.com/blog_atom.rss",
-    "title": "Printing Presses Are Giant GPUs",
-    "url": "https://caseymuratori.com/blog_0038",
-    "date": "2020-04-28T00:00:00+00:00",
-    "site": "https://caseymuratori.com/blog",
-    "domain": "caseymuratori.com"
-  },
-  {
-    "blog": "Casey Muratori",
-    "feed": "https://caseymuratori.com/blog_atom.rss",
-    "title": "Jittering Fonts in Photoshop with Prime Pussify",
-    "url": "https://caseymuratori.com/blog_0037",
-    "date": "2020-04-18T00:00:00+00:00",
-    "site": "https://caseymuratori.com/blog",
-    "domain": "caseymuratori.com"
-  },
-  {
-    "blog": "Casey Muratori",
-    "feed": "https://caseymuratori.com/blog_atom.rss",
-    "title": "Stable Filtering  -  Part 2",
-    "url": "https://caseymuratori.com/blog_0036",
-    "date": "2019-03-25T00:00:00+00:00",
-    "site": "https://caseymuratori.com/blog",
-    "domain": "caseymuratori.com"
   }
 ]

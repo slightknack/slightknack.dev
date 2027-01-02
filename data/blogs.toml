@@ -1,3 +1,4 @@
+# I commented out dead feeds, will uncomment if active again.
 blogs = [
   { name = "Bob Nystrom", site = "https://journal.stuffwithstuff.com/", feed = "https://journal.stuffwithstuff.com/atom.xml" },
   { name = "Steven Wittens", site = "https://acko.net/", feed = "https://acko.net/atom.xml" },
@@ -5,7 +6,7 @@ blogs = [
   { name = "Evan Miller", site = "https://evanmiller.org/", feed = "https://www.evanmiller.org/news.xml" },
   # { name = "Graydon Hoare", site = "https://graydon2.dreamwidth.org/", feed = "https://graydon2.dreamwidth.org/data/atom" },
   { name = "Salvatore Sanfilippo", site = "https://www.antirez.com/", feed = "https://www.antirez.com/rss" },
-  { name = "Casey Muratori", site = "https://caseymuratori.com/blog", feed = "https://caseymuratori.com/blog_atom.rss" },
+  # { name = "Casey Muratori", site = "https://caseymuratori.com/blog", feed = "https://caseymuratori.com/blog_atom.rss" },
   { name = "Max Slater", site = "https://thenumb.at/", feed = "https://thenumb.at/index.xml" },
   { name = "Matt Keeter", site = "https://www.mattkeeter.com/", feed = "https://www.mattkeeter.com/atom.xml" },
   { name = "Jamie Brandon", site = "https://www.scattered-thoughts.net/", feed = "https://www.scattered-thoughts.net/atom.xml" },
@@ -23,7 +24,7 @@ blogs = [
   { name = "Nikita Prokopov", site = "https://tonsky.me/", feed = "https://tonsky.me/atom.xml" },
   { name = "Steve Klabnik", site = "https://steveklabnik.com/", feed = "https://steveklabnik.com/feed.xml" },
   { name = "John Nunley", site = "https://notgull.net/", feed = "https://notgull.net/feed.xml" },
-  { name = "Gwern", site = "https://gwern.net/", feed = "https://gwern.substack.com/feed" },
+  # { name = "Gwern", site = "https://gwern.net/", feed = "https://gwern.substack.com/feed" },
   { name = "Vitalik Buterin", site = "https://vitalik.eth.limo/", feed = "https://vitalik.eth.limo/feed.xml" },
   { name = "Russ Cox", site = "https://research.swtch.com/", feed = "https://research.swtch.com/feed.atom" },
   # { name = "Simon Willison", site = "https://simonwillison.net/", feed = "https://simonwillison.net/atom/everything/" },
