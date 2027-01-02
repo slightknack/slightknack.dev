@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1"
+        />
+        <meta name="description" content="A cozy little corner of the web." />
+        <title>
+            Freenet can probably support global consensus · Isaac Clayton
+        </title>
+        <link rel="preload stylesheet" href="/fonts.css" as="style" />
+        <link rel="stylesheet" href="/reset.css" />
+        <link rel="stylesheet" href="/base.css" />
+        <link rel="stylesheet" href="/layout.css" />
+        <link rel="icon" type="image/png" href="/icon.png" />
+        <link rel="alternate" type="application/atom+xml" href="https://slightknack.dev/atom.xml" />
+        <script data-goatcounter="https://slightknack.goatcounter.com/count"
+                async src="//gc.zgo.at/count.js"></script>
+        <!-- <script async defer type="text/javascript"
+        src="https://rawgit.com/patriciogonzalezvivo/glslCanvas/master/dist/GlslCanvas.js">
+        </script> -->
+        <!-- <script type="text/javascript" src="/elasticlunr.min.js" defer></script> -->
+        <!-- <script type="text/javascript" src="/search_index.en.js" defer></script> -->
+        <!-- <script type="text/javascript" src="/search.js" defer></script> -->
+
+        <!-- maybe one day I'll bother to get these working... -->
+        <!-- <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/turbolinks/5.2.0/turbolinks.js"></script> -->
+        <!-- <script type="module">
+            import hotwiredTurbo from 'https://cdn.skypack.dev/@hotwired/turbo';
+        </script> -->
+
+         
+    </head>
+
+    <body style="overflow-x: hidden">
+        
+<!-- <div class="container"> -->
+    <!-- <div class="sidebar">
+    </div> -->
+    <div class="content" id="top">
+        <div class="narrow">
+            <div class="navigation">
+                
+                    
+<ul class="menu">
+    <li class="pill pill-square"><a class="tag" href="/"><strong>IC</strong></a></li>
+    
+    
+        
+        
+            
+            <li class="pill"><a class="tag" href="https:&#x2F;&#x2F;slightknack.dev&#x2F;about&#x2F;">About</a></li>
+        
+    
+        
+        
+            
+            <li class="pill"><a class="tag" href="https:&#x2F;&#x2F;slightknack.dev&#x2F;archive&#x2F;">Archive</a></li>
+        
+    
+        
+        
+            
+            <li class="pill"><a class="tag" href="https:&#x2F;&#x2F;slightknack.dev&#x2F;friends&#x2F;">Friends</a></li>
+        
+    
+        
+        
+            
+            <li class="pill"><a class="tag" href="https:&#x2F;&#x2F;slightknack.dev&#x2F;daily&#x2F;"><strong>Daily</strong></a></li>
+        
+    
+        
+        
+            
+            <li class="pill"><a class="tag" href="https:&#x2F;&#x2F;slightknack.dev&#x2F;blog&#x2F;">Blog</a></li>
+        
+    
+        
+        
+            
+            <li class="pill"><a class="tag" href="https:&#x2F;&#x2F;slightknack.dev&#x2F;projects&#x2F;">Projects</a></li>
+        
+    
+        
+        
+            
+            <li class="pill"><a class="tag" href="https:&#x2F;&#x2F;slightknack.dev&#x2F;passerine&#x2F;">Passerine</a></li>
+        
+    
+        
+        
+            
+            <li class="pill"><a class="tag" href="https:&#x2F;&#x2F;slightknack.dev&#x2F;gallery&#x2F;">Gallery</a></li>
+        
+    
+    
+<li class="pill">
+    <a class="tag" href="https://goto.isaac.sh">Goto ↬</a>
+</li>
+<li class="pill">
+    <a class="tag" href="https://stats.isaac.sh">Stats ↬</a>
+</li>
+<li class="pill">
+    <a class="tag" href="https://git.isaac.sh">Github ↬</a>
+</li>
+<li class="pill">
+    <a class="tag" href="https://slightknack.dev/atom.xml">RSS ↬</a>
+</li>
+
+</ul>
+
+                
+
+                <div>
+</div>
+            </div>
+
+            <!-- <div class="text-input-container">
+                <input
+                    id="search"
+                    type="search"
+                    placeholder="Jump to..."
+                    autocomplete="off"
+                />
+                <div class="search-results" style="display: none">
+                    <div class="search-results__items"></div>
+                </div>
+            </div> -->
+
+            
+<h1 class="title" style="margin-top: 0;"><span class="pill"><a class="tag" href="..">26</a></span><br>Freenet can probably support global consensus</h1>
+<p class="tag">
+<a rel="author" href="https://slightknack.dev/about/">Isaac Clayton</a> · 2026-12-26<script>
+{
+    const published = new Date("2026-12-26");
+    const today = new Date();
+    const thisYear = today.getUTCFullYear();
+
+    const yearsApart = thisYear - published.getUTCFullYear();
+    const anniversary = Date.UTC(thisYear, published.getUTCMonth(), published.getUTCDate());
+    const years = today.getTime() < anniversary ? yearsApart - 1 : yearsApart;
+
+    if (years >= 1) {
+        const age = years === 1 ? "a year" : `${years} years`;
+        document.currentScript.before(` · over ${age} old`);
+    }
+}
+</script>
+ · 1152 words</p>
+<!--*... even though it says it can't.*-->
+<p>Merry (late) Christmas! Happy Boxing Day, to those who celebrate. Brief post today.</p>
+<p>I’d like to talk about the <a href="https://freenet.org/pdf/freenet-whitepaper.pdf">new Freenet</a>, which <a href="https://freenet.org/about/news/freenet-1-0/">recently hit 1.0</a>. It’s by <a href="https://github.com/sanity">Ian Clarke</a>, who wrote the <a href="https://snap.stanford.edu/class/cs224w-readings/clarke00freenet.pdf">original Freenet</a> back in 1999 (now <a href="https://www.hyphanet.org/">Hyphanet</a>).</p>
+<p>The basic idea of Freenet is this (taken from the abstract of the first link above):</p>
+<blockquote>
+<p>Freenet is a peer-to-peer platform for building real-time decentralized applications without global consensus. […] The platform does not impose a single consistency model. Instead, each contract exposes an idempotent commutative merge operation (equivalently, a join-semilattice) and an application-defined summary/delta protocol for efficient synchronization.</p>
+</blockquote>
+<p>Two things I want to highlight:</p>
+<ol>
+<li>
+<p>“[E]ach contract exposes an idempotent commutative merge operation (equivalently, a join-semilattice)”. This is a CRDT (Conflict-free replicated datatype). Basically, some data and an associated merge operation, where you can merge changes in any order and always arrive at the same result. The simplest example is a max-counter. Let the data be a natural number, and the merge operation be <code>max(·, ·)</code>. It’s easy to show that, given an arbitrary set of numbers, after merging all numbers using any tree of <code>max</code> applications, the result will always be the maximum number in the set. This is a simple CRDT, but lots of things can be CRDTs, like sets, lists, chat rooms, and even <a href="https://automerge.org/docs/reference/documents/rich-text/">rich-text documents</a>.</p>
+</li>
+<li>
+<p>“[W]ithout global consensus”. Global consensus means putting every event in a global linear order. If you have a set of events that grows over time, this means committing to some totally ordered prefix of events, and ensuring that the arrival of new events cannot change that prefix. What’s tricky about CRDTs is, imagine that we’re offline: I commit to the prefix <code>[X]</code> and you commit to the prefix <code>[Y]</code>. When we reconnect, while we <em>could</em> deterministically decide whether the order should be <code>[X, Y]</code> or <code>[Y, X]</code>, either choice violates one of our committed prefixes. If we commit to bad prefixes, there’s no merge operation that will save us; someone must lose. So global consensus with a CRDT is not possible, right?</p>
+</li>
+</ol>
+<p>Well, kind of. The long story short is that you can implement global consensus with CRDTs, c.f. <em>Paxos Made Eventually Consistent, 10.4</em> in <a href="https://tuprints.ulb.tu-darmstadt.de/entities/publication/387ac1e0-f5dd-4619-bf0e-523e63e39ea1">Ragnar Mogk’s 2021 dissertation</a>. The way Mogk does this is by taking an existing consensus algorithm capable of establishing a global linear order, and represents this algorithm’s messages in a manner compatible with a CRDT merge. <span class=aside>As a gripping plot twist, Mogk goes with Raft consensus, not Paxos.</span> With this representation, while CRDT state may change from round to round, we only ever commit to a ordered prefix once we know that it is safe to do so.</p>
+<p>Paxos-as-a-CRDT is a little overkill to illustrate the idea, though. The main trick is to <strong>separate the history of the consensus algorithm from the derived history of events</strong>. The history of the consensus algorithm can be something like a grow-only set of messages, which is a valid CRDT. <span class=aside>This CRDT is pretty simple: The data is a set of objects, and the merge operation is the <code>union(·, ·)</code> of two sets. If you have a set of sets, no matter in which order you take the union of those sets, the resulting set will always be the union of all those sets.</span> Given a set of consensus protocol messages, we can then define an operation that computes the maximum-length safe prefix of derived history that we can commit to given the information we have. Dumb merge, smart projection of state.</p>
+<p>It’s getting late, so I’ve commented out the rest of this blog post. In the next part, which I’ll probably publish Monday, I’ll walk through a simple consensus algorithm, implemented as a CRDT, that linearizes history. This algorithm won’t be as robust as Paxos, but I will show how to design an algorithm that can make progress totally ordering events, as long as a majority of a fixed set of well-behaving nodes are reachable, and how a few natural extensions could lead to a system supporting all the features of Paxos or Raft.</p>
+<!--I don't want to go over Paxos, but I'd like to quickly help you build some intuition as to how it might be possible to achieve global consensus with CRDTs.
+
+# Ordering messages.
+
+To build consensus with CRDTs, we'll start with a growable set. This CRDT is pretty simple: The data is a set of objects, and the merge operation is `union(·, ·)` of those two sets. It's a simple exercise to show that if you have a set of sets, no matter in which order you take the union of those sets, the resulting set will always be the union of all sets.
+
+If we have a growable set CRDT of messages, how can we order messages? One simple approach is:
+
+1. Let every message include a set of message ids it occurs after.
+2. This creates a Directed Acyclic Graph (DAG) of messages.
+3. To order messages at any point, topologically sort the DAG, breaking ties by sorting on a second key, like message author, or hash of contents.
+
+Let's see if this meets the properties required for global linear ordering:
+
+- Puts events in order -- yes!
+- Commits to an ordered prefix -- well, we haven't really talked about this yet. Suppose we commit to the prefix of whatever topological order we have so far, would that work?
+- Ensures the prefix does not change when new data arrives -- uh oh, we're in hot water now. If we receive a message late, the topological sort might put it earlier in our sort, but that would totally change and ruin our ordered prefix!
+
+So while this approach allows us to order a set of events, it does not guarantee that this order is linear, bummer. An easier way to represent the same topological ordering is with a Lamport timestamp, a counter, instead of a set of earlier messages. Essentially:
+
+1. Assign every message a sequence number, starting from zero and counting up.
+2. Whenever you send a message, set its sequence number to one more than the latest sequence number you've seen.
+3. To order messages, sort by sequence number. Break ties by sorting on a second key, like message author.
+
+So it's clear that we can't just commit to whatever order the topological sort suggests as our prefix. Can we choose a safe prefix?
+
+# Committing to a prefix-->
+<div class=boxed>
+<p><strong>Daily reading: <a href="https://brooker.co.za/blog/2014/01/12/ben-or.html">Brooker: Distributed Consensus, Beating Impossibility with Probability One</a></strong></p>
+</div>
+
+
+        </div>
+        <div class="narrow-unpadded">
+            <p class="tag" style="text-wrap: balance;">
+                Padded so you can keep scrolling.
+                Jump <a href="#top">back up to the top of this page</a>?
+                All prose on this website is written by me, Isaac. I feel very strongly about preserving my voice, and will not use AI to publish prose under my name.
+            </p>
+        </div>
+    </div>
+<!-- </div> -->
+
+    </body>
+</html>
