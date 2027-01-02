@@ -29,4 +29,5 @@ blogs = [
   { name = "Russ Cox", site = "https://research.swtch.com/", feed = "https://research.swtch.com/feed.atom" },
   # { name = "Simon Willison", site = "https://simonwillison.net/", feed = "https://simonwillison.net/atom/everything/" },
   { name = "Maggie Appleton", site = "https://maggieappleton.com/", feed = "https://maggieappleton.com/rss.xml" },
+  { name = "Linus Lee", site = "https://thesephist.com/", feed = "https://thesephist.com/index.xml" },
 ]

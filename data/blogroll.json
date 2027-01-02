@@ -63,6 +63,15 @@
     "domain": "entropicthoughts.com"
   },
   {
+    "blog": "Linus Lee",
+    "feed": "https://thesephist.com/index.xml",
+    "title": "Loglines and the notational interface",
+    "url": "https://thesephist.com/posts/loglines/",
+    "date": "2026-12-28T05:34:53+00:00",
+    "site": "https://thesephist.com/",
+    "domain": "thesephist.com"
+  },
+  {
     "blog": "Armin Ronacher",
     "feed": "https://lucumr.pocoo.org/feed.atom",
     "title": "Endings and Beginnings",
@@ -234,6 +243,15 @@
     "domain": "www.scattered-thoughts.net"
   },
   {
+    "blog": "Linus Lee",
+    "feed": "https://thesephist.com/index.xml",
+    "title": "Joining Engram and seeing the magic",
+    "url": "https://thesephist.com/posts/engram/",
+    "date": "2026-12-02T18:23:26+00:00",
+    "site": "https://thesephist.com/",
+    "domain": "thesephist.com"
+  },
+  {
     "blog": "Marc Brooker",
     "feed": "https://brooker.co.za/blog/atom.xml",
     "title": "Building Correct Systems Software",
@@ -295,6 +313,15 @@
     "date": "2026-11-18T00:00:00+00:00",
     "site": "https://brooker.co.za/blog/",
     "domain": "brooker.co.za"
+  },
+  {
+    "blog": "Linus Lee",
+    "feed": "https://thesephist.com/index.xml",
+    "title": "Keeping the flame",
+    "url": "https://thesephist.com/posts/flame/",
+    "date": "2026-11-09T09:28:20+00:00",
+    "site": "https://thesephist.com/",
+    "domain": "thesephist.com"
   },
   {
     "blog": "Maggie Appleton",
