@@ -8,7 +8,7 @@
 {% endmacro artbit %}
 
 {% macro published(date) %}
-{{ date }}<script>
+<a rel="author" href="{{ get_url(path='@/about/_index.md') }}">{{ config.author }}</a> · {{ date }}<script>
 {
     const published = new Date("{{ date | date(format='%Y-%m-%d') }}");
     const today = new Date();
