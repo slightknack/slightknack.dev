@@ -182,12 +182,34 @@ a {
         color 100ms ease;
 }
 
+/* Browsers allow :visited to change border color, but not border style.
+   Fill the gaps behind a dashed border so unvisited links still look solid. */
+a:where([href]:not(.plain, .pill a)) {
+    border-bottom-style: dashed;
+    background-image: linear-gradient(var(--fill-accent), var(--fill-accent)),
+        linear-gradient(var(--fill-accent), var(--fill-accent));
+    background-origin: padding-box, border-box;
+    background-size: 100% 0, 100% 2px;
+}
+
+:where(.boxed, .search-results__item) {
+    --link-surface: var(--fill-soft);
+}
+
+a:where([href]:not(.plain, .pill a)):visited {
+    border-bottom-color: var(--link-surface, var(--fill-bg));
+}
+
 a:hover,
 a:active,
 a:focus {
     /* border-bottom: 2px solid var(--fill-text); */
     background-size: 100% 100%;
     color: var(--fill-bg);
+}
+
+a:where([href]:not(.plain, .pill a)):is(:hover, :active, :focus) {
+    background-size: 100% 100%, 100% 2px;
 }
 
 em,

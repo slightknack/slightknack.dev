@@ -8,7 +8,7 @@ artbit = "doorstep.png"
 
 <div class="boxed">
 
-*N.B.* I'm publishing some gems from writing I did over the course of two years while living in Brazil. Read [the first post](/blog/writing) for more context.
+*N.B.* I'm publishing some gems from writing I did over the course of two years while living in Brazil. Read [the first post](@/blog/writing.md) for more context.
 
 </div>
 

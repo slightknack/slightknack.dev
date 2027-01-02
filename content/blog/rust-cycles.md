@@ -248,7 +248,7 @@ Take a second to internalize this.
 
 > No, seriously, take a second to internalize this.
 
-If you want to learn more, I recommend you read the [_Subtyping and Variance_](https://doc.rust-lang.org/nomicon/subtyping.html) section of the Rustonomicon. If not, we'll revisit this topic [later](subtyping-and-variance).
+If you want to learn more, I recommend you read the [_Subtyping and Variance_](https://doc.rust-lang.org/nomicon/subtyping.html) section of the Rustonomicon. If not, we'll revisit this topic [later](#subtyping-and-variance).
 
 > An easy way to remember this relationship is that `'static`, as in `&'static str`, is the subtype of _all_ lifetimes, because `'static` outlives all other lifetimes.
 

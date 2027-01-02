@@ -10,11 +10,24 @@
 {% set passerine = get_section(path="passerine/_index.md") %}
 {% set gallery = get_section(path="gallery/_index.md") %}
 
-{% set all_pages = blog.pages | concat(with=passerine.pages) | concat(with=gallery.pages) | sort(attribute="date") | reverse %}
+{% set daily = get_section(path="daily/_index.md") %}
+{% set all_pages = blog.pages | concat(with=passerine.pages) | concat(with=gallery.pages) | concat(with=daily.pages) | sort(attribute="date") | reverse %}
 
 {% set_global current_year = "" %}
 {% set_global year_count = 0 %}
+{% set_global last_daily_month = "" %}
 {% for page in all_pages %}
+    {% set_global note_count = 0 %}
+    {% if "daily/_index.md" in page.ancestors %}
+        {% set month = page.date | date(format="%Y-%m") %}
+        {% if month == last_daily_month %}{% continue %}{% endif %}
+        {% set_global last_daily_month = month %}
+        {% for note in daily.pages %}
+            {% if note.date | date(format="%Y-%m") == month %}
+                {% set_global note_count = note_count + 1 %}
+            {% endif %}
+        {% endfor %}
+    {% endif %}
     {% set page_year = page.date | date(format="%Y") %}
     {% if page_year != current_year %}
         {% if current_year != "" %}</ul>{% endif %}
@@ -27,12 +40,15 @@
     <li style="list-style: none;">
         <span class="tag">{{ page.date }}</span>
         <span class="pill">
-            <a class="tag" href="{% if page.permalink is containing("/blog/") %}/blog{% elif page.permalink is containing("/passerine/") %}/passerine{% elif page.permalink is containing("/gallery/") %}/gallery{% endif %}">
-                {% if page.permalink is containing("/blog/") %}Blog{% elif page.permalink is containing("/passerine/") %}Passerine{% elif page.permalink is containing("/gallery/") %}Gallery{% endif %}
-            </a>
+            {% set source = get_section(path=page.ancestors | last, metadata_only=true) %}
+            <a class="tag" href="{{ source.permalink }}">{{ source.title }}</a>
         </span>
-        <a href="{{ page.permalink | safe }}">{{ page.title }}</a>
-        <span class="tag">{{ page.reading_time }}&nbsp;min.</span>
+        {% if note_count > 1 %}
+            <a href="{{ daily.permalink }}#{{ last_daily_month }}">{{ note_count }} daily notes for {{ page.date | date(format="%B") }}</a>
+        {% else %}
+            <a href="{{ page.permalink | safe }}">{{ page.title }}</a>
+            <span class="tag">{{ page.reading_time }}&nbsp;min.</span>
+        {% endif %}
     </li>
 {% endfor %}
 {% if current_year != "" %}</ul>{% endif %}

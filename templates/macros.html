@@ -26,13 +26,22 @@
 </script>
 {% endmacro published %}
 
+{% macro nav(current_path, ancestors) %}
+<ul class="menu">
+    <li class="pill pill-square"><a class="tag" href="/"><strong>IC</strong></a></li>
+    {% set index = get_section(path="_index.md") %}
+    {% for s in index.subsections %}
+        {% set subsection = get_section(path=s) %}
+        {% if subsection.extra.show_in_nav | default(value=true) %}
+            {% set active = current_path == subsection.path or s in ancestors %}
+            <li class="pill"><a class="tag" href="{{ subsection.permalink }}">{% if active %}<strong>{% endif %}{{ subsection.title }}{% if active %}</strong>{% endif %}</a></li>
+        {% endif %}
+    {% endfor %}
+    {{ self::extranav() }}
+</ul>
+{% endmacro nav %}
+
 {% macro extranav() %}
-<li class="pill">
-    <a class="tag" href="/aerocode.html">Aerocode ↬</a>
-</li>
-<li class="pill">
-    <a class="tag" href="/fortune.html">Fortune ↬</a>
-</li>
 <li class="pill">
     <a class="tag" href="https://goto.isaac.sh">Goto ↬</a>
 </li>

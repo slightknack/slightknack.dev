@@ -26,7 +26,7 @@
         {% set page_month = page.date | date(format="%Y-%m") %}
         {% if page_month == month %}
             {% if first_of_month %}
-                <h2>{{ page.date | date(format="%B %Y") }}</h2>
+                <h2 id="{{ month }}">{{ page.date | date(format="%B %Y") }}</h2>
                 <ul style="padding-left: 0;">
                 {% set_global first_of_month = false %}
             {% endif %}

@@ -501,7 +501,7 @@
     "title": "A 17th-century font in a 21st-century thesis",
     "url": "https://www.linyangchen.com/Typography-Fell-Types-font",
     "note": "",
-    "used": false
+    "used": true
   },
   {
     "date": "2023-07-18",
@@ -529,7 +529,7 @@
     "title": "How the RWKV language model works",
     "url": "https://johanwind.github.io/2023/03/23/rwkv_details.html",
     "note": "",
-    "used": false
+    "used": true
   },
   {
     "date": "2023-06-28",
@@ -1026,7 +1026,7 @@
     "title": "Brooker: Distributed Consensus, Beating Impossibility with Probability One",
     "url": "https://brooker.co.za/blog/2014/01/12/ben-or.html",
     "note": "",
-    "used": false
+    "used": true
   },
   {
     "date": "2023-12-16",
@@ -1572,7 +1572,7 @@
     "title": "Nuberodesign, save changes before quitting?",
     "url": "https://www.nubero.ch/blog/004",
     "note": "",
-    "used": true
+    "used": false
   },
   {
     "date": "2024-04-19",

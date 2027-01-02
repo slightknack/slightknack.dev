@@ -1,6 +1,6 @@
 +++
 title = "Gallery"
-weight = 6
+weight = 8
 sort_by = "date"
 template = "section-gallery-2.html"
 page_template = "page-embed.html"

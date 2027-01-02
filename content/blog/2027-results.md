@@ -11,7 +11,7 @@ Five years ago today, on January 4th, 2022, I wrote a piece titled:
 
 <div class=boxed>
 
-**[Predicting the technology of 2027](/blog/2027/):** What's is not common today that I think will be really common 5 years from now?
+**[Predicting the technology of 2027](@/blog/2027.md):** What's is not common today that I think will be really common 5 years from now?
 
 </div>
 

@@ -336,7 +336,7 @@ What a time to be alive.
 {{ mathjax() }}
 
 [ds]: https://arxiv.org/abs/2501.12948
-[cc]: /blog/constraints
+[cc]: @/blog/constraints.md
 [dt]: https://arxiv.org/pdf/2106.01345
 [pe]: https://projecteuler.net/archives
 [tt]: https://x.com/slightknack/status/1884236593483198705

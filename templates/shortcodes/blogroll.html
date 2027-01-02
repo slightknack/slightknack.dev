@@ -1,0 +1,11 @@
+{% set posts = load_data(path="data/blogroll.json") %}
+<ul class="blogroll" style="padding-left: 0;">
+{% for post in posts %}
+<li style="list-style: none;">
+    <div class="boxed">
+        <h1 style="margin-top: 20pt"><a href="{{ post.url }}">{{ post.title }}</a></h1>
+        <p class="tag"><time datetime="{{ post.date }}">{{ post.date | date(format="%Y-%m-%d") }}</time> · {{ post.blog }} · <a href="{{ post.site }}">{{ post.domain }}</a></p>
+    </div>
+</li>
+{% endfor %}
+</ul>

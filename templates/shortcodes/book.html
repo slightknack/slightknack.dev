@@ -1,0 +1,60 @@
+<style>
+.book-review {
+    display: grid;
+    grid-template-columns: 30% 1fr;
+    padding: 0;
+    overflow: hidden;
+}
+
+.book-review > img {
+    contain: size;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    margin: 0;
+    border-radius: 0;
+}
+
+.book-review > div {
+    min-width: 0;
+    padding: 20pt;
+}
+
+.book-review p {
+    margin: 0;
+}
+
+.book-review .book-rating {
+    margin-top: 15pt;
+}
+
+.book-review .book-stars {
+    display: block;
+    font-size: 2em;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+    .book-review {
+        display: block;
+    }
+
+    .book-review > img {
+        contain: none;
+        height: auto;
+    }
+}
+</style>
+
+<div class="boxed book-review">
+    <img src="{{ cover }}" alt="Cover of {{ title }}" />
+    <div>
+        <h1 style="margin-top: 20pt">{{ title }}</h1>
+        {% if author %}<p class="tag">{{ author }}</p>{% endif %}
+        <p class="book-rating">
+            <span class="book-stars">{% for star in range(end=rating) %}★{% endfor %}</span>
+            <span>({{ rating }} star{{ rating | pluralize }})</span>
+        </p>
+    </div>
+</div>

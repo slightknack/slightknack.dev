@@ -1,11 +1,29 @@
-on: push
+on:
+  push:
+  schedule:
+    - cron: '0 0 * * *' # Midnight UTC
 name: Build and deploy GH Pages
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: checkout
         uses: actions/checkout@v4
+      - name: Refresh blogroll
+        if: github.event_name == 'schedule'
+        run: ./update
+      - name: Save refreshed blogroll for future push builds
+        if: github.event_name == 'schedule'
+        run: |
+          git add -- data/blogroll.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh blogroll'
+            git push
+          fi
       - name: build_and_deploy
         uses: shalzz/zola-deploy-action@v0.19.2
         env:

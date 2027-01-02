@@ -6,7 +6,7 @@ date = 2025-04-17
 artbit = "6_whale.png"
 +++
 
-An old note. I'm publishing a backlog of writing I've done. Read [the first post](/blog/writing) for more context.
+An old note. I'm publishing a backlog of writing I've done. Read [the first post](@/blog/writing.md) for more context.
 
 ---
 

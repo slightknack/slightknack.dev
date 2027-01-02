@@ -6,7 +6,7 @@ date = 2025-04-16
 artbit = "1_cabinet.png"
 +++
 
-> I'm publishing a backlog of writing I've done. Read [the first post](/blog/writing) for more context. On today's menu: I have been thinking about CRDTs and synchronization for a few years (e.g. this [old post](/blog/backing-crdt-store) about CRDTs). I'm a fan also of functional-relational programming (but think in its purest form it can look *so much cooler* than React). In the post that follows, I try to pull some of these disparate threads together. Enjoy!
+> I'm publishing a backlog of writing I've done. Read [the first post](@/blog/writing.md) for more context. On today's menu: I have been thinking about CRDTs and synchronization for a few years (e.g. this [old post](@/blog/backing-crdt-store.md) about CRDTs). I'm a fan also of functional-relational programming (but think in its purest form it can look *so much cooler* than React). In the post that follows, I try to pull some of these disparate threads together. Enjoy!
 
 # Stop Building Databases
 

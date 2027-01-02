@@ -1,0 +1,731 @@
+[
+  {
+    "blog": "Fernando Borretti",
+    "feed": "https://borretti.me/feed.xml",
+    "title": "Books I Enjoyed In 2026H2",
+    "url": "https://borretti.me/article/books-i-enjoyed-in-2026h2",
+    "date": "2027-01-01T00:00:00+00:00",
+    "site": "https://borretti.me/article/",
+    "domain": "borretti.me"
+  },
+  {
+    "blog": "Armin Ronacher",
+    "feed": "https://lucumr.pocoo.org/feed.atom",
+    "title": "Agents Don’t Hallucinate",
+    "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+    "date": "2027-01-01T00:00:00+00:00",
+    "site": "https://lucumr.pocoo.org/",
+    "domain": "lucumr.pocoo.org"
+  },
+  {
+    "blog": "Bob Nystrom",
+    "feed": "https://journal.stuffwithstuff.com/atom.xml",
+    "title": "No One Knows What’s Coming",
+    "url": "http://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
+    "date": "2026-12-31T08:00:00+00:00",
+    "site": "https://journal.stuffwithstuff.com/",
+    "domain": "journal.stuffwithstuff.com"
+  },
+  {
+    "blog": "Steve Klabnik",
+    "feed": "https://steveklabnik.com/feed.xml",
+    "title": "On the twilight of the last normal year",
+    "url": "https://steveklabnik.com/writing/on-the-twilight-of-the-last-normal-year/",
+    "date": "2026-12-31T00:00:00+00:00",
+    "site": "https://steveklabnik.com/",
+    "domain": "steveklabnik.com"
+  },
+  {
+    "blog": "Aleksey Kladov",
+    "feed": "https://matklad.github.io/feed.xml",
+    "title": "A Brief History of Human Condition",
+    "url": "https://matklad.github.io/2026/12/30/history-of-human-condition.html",
+    "date": "2026-12-30T00:00:00+00:00",
+    "site": "https://matklad.github.io/",
+    "domain": "matklad.github.io"
+  },
+  {
+    "blog": "Max Bernstein",
+    "feed": "https://bernsteinbear.com/feed.xml",
+    "title": "Building a tiny proof checker",
+    "url": "https://bernsteinbear.com/blog/tiny-proof/?utm_source=rss",
+    "date": "2026-12-30T00:00:00+00:00",
+    "site": "https://bernsteinbear.com/",
+    "domain": "bernsteinbear.com"
+  },
+  {
+    "blog": "Entropic Thoughts",
+    "feed": "https://entropicthoughts.com/feed",
+    "title": "One-liner for percentile annotations",
+    "url": "https://entropicthoughts.com/percentile-annotations-oneliner",
+    "date": "2026-12-28T23:00:00+00:00",
+    "site": "https://entropicthoughts.com/",
+    "domain": "entropicthoughts.com"
+  },
+  {
+    "blog": "Armin Ronacher",
+    "feed": "https://lucumr.pocoo.org/feed.atom",
+    "title": "Endings and Beginnings",
+    "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+    "date": "2026-12-27T00:00:00+00:00",
+    "site": "https://lucumr.pocoo.org/",
+    "domain": "lucumr.pocoo.org"
+  },
+  {
+    "blog": "Matt Keeter",
+    "feed": "https://www.mattkeeter.com/atom.xml",
+    "title": "LLMs love explaining my own work to me",
+    "url": "https://mattkeeter.com/blog/2026-12-24-recruiters",
+    "date": "2026-12-24T00:00:00+00:00",
+    "site": "https://www.mattkeeter.com/",
+    "domain": "www.mattkeeter.com"
+  },
+  {
+    "blog": "Niko Matsakis",
+    "feed": "https://smallcultfollowing.com/babysteps/atom.xml",
+    "title": "Rust in 2027: Runtime safety as the new normal",
+    "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/24/runtime-safety/?utm_source=atom_feed",
+    "date": "2026-12-24T00:00:00+00:00",
+    "site": "https://smallcultfollowing.com/babysteps/",
+    "domain": "smallcultfollowing.com"
+  },
+  {
+    "blog": "Niko Matsakis",
+    "feed": "https://smallcultfollowing.com/babysteps/atom.xml",
+    "title": "AnchorBook and other \"design languages\"",
+    "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/23/anchorbook/?utm_source=atom_feed",
+    "date": "2026-12-23T00:00:00+00:00",
+    "site": "https://smallcultfollowing.com/babysteps/",
+    "domain": "smallcultfollowing.com"
+  },
+  {
+    "blog": "Matt Keeter",
+    "feed": "https://www.mattkeeter.com/atom.xml",
+    "title": "Tree biasing in the Fidget bytecode interpreter",
+    "url": "https://mattkeeter.com/blog/2026-12-22-tree-biasing",
+    "date": "2026-12-22T00:00:00+00:00",
+    "site": "https://www.mattkeeter.com/",
+    "domain": "www.mattkeeter.com"
+  },
+  {
+    "blog": "Niko Matsakis",
+    "feed": "https://smallcultfollowing.com/babysteps/atom.xml",
+    "title": "Bloom: a (wip) design language for agentic development",
+    "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/?utm_source=atom_feed",
+    "date": "2026-12-22T00:00:00+00:00",
+    "site": "https://smallcultfollowing.com/babysteps/",
+    "domain": "smallcultfollowing.com"
+  },
+  {
+    "blog": "Entropic Thoughts",
+    "feed": "https://entropicthoughts.com/feed",
+    "title": "VC time travelling in Emacs",
+    "url": "https://entropicthoughts.com/time-travelling-with-vc-mode",
+    "date": "2026-12-21T23:00:00+00:00",
+    "site": "https://entropicthoughts.com/",
+    "domain": "entropicthoughts.com"
+  },
+  {
+    "blog": "Fernando Borretti",
+    "feed": "https://borretti.me/feed.xml",
+    "title": "Human Knowledge and Misuse Risk",
+    "url": "https://borretti.me/article/human-knowledge-and-misuse-risk",
+    "date": "2026-12-21T00:00:00+00:00",
+    "site": "https://borretti.me/article/",
+    "domain": "borretti.me"
+  },
+  {
+    "blog": "Fernando Borretti",
+    "feed": "https://borretti.me/feed.xml",
+    "title": "Superintelligence Is Not a Useful Concept",
+    "url": "https://borretti.me/article/superintelligence-is-not-a-useful-concept",
+    "date": "2026-12-17T00:00:00+00:00",
+    "site": "https://borretti.me/article/",
+    "domain": "borretti.me"
+  },
+  {
+    "blog": "Entropic Thoughts",
+    "feed": "https://entropicthoughts.com/feed",
+    "title": "LLMs set alert thresholds",
+    "url": "https://entropicthoughts.com/llms-set-alert-thresholds",
+    "date": "2026-12-14T23:00:00+00:00",
+    "site": "https://entropicthoughts.com/",
+    "domain": "entropicthoughts.com"
+  },
+  {
+    "blog": "Armin Ronacher",
+    "feed": "https://lucumr.pocoo.org/feed.atom",
+    "title": "A Language For Nobody",
+    "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+    "date": "2026-12-13T00:00:00+00:00",
+    "site": "https://lucumr.pocoo.org/",
+    "domain": "lucumr.pocoo.org"
+  },
+  {
+    "blog": "jyn",
+    "feed": "https://jyn.dev/atom.xml",
+    "title": "Rust needs to decentralize",
+    "url": "https://jyn.dev/rust-needs-to-decentralize/",
+    "date": "2026-12-12T00:00:00+00:00",
+    "site": "https://jyn.dev/",
+    "domain": "jyn.dev"
+  },
+  {
+    "blog": "Max Bernstein",
+    "feed": "https://bernsteinbear.com/feed.xml",
+    "title": "Looking at IR is good, actually",
+    "url": "https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss",
+    "date": "2026-12-11T00:00:00+00:00",
+    "site": "https://bernsteinbear.com/",
+    "domain": "bernsteinbear.com"
+  },
+  {
+    "blog": "jyn",
+    "feed": "https://jyn.dev/atom.xml",
+    "title": "Open Source is about design work",
+    "url": "https://jyn.dev/open-source-is-about-interface-design/",
+    "date": "2026-12-11T00:00:00+00:00",
+    "site": "https://jyn.dev/",
+    "domain": "jyn.dev"
+  },
+  {
+    "blog": "jyn",
+    "feed": "https://jyn.dev/atom.xml",
+    "title": "Funding incentives for OSS are changing",
+    "url": "https://jyn.dev/funding-incentives-for-oss-are-changing/",
+    "date": "2026-12-10T00:00:00+00:00",
+    "site": "https://jyn.dev/",
+    "domain": "jyn.dev"
+  },
+  {
+    "blog": "Maggie Appleton",
+    "feed": "https://maggieappleton.com/rss.xml",
+    "title": "Speculative Design in Unreasonable Times",
+    "url": "https://maggieappleton.com/unreasonable-times",
+    "date": "2026-12-09T00:00:00+00:00",
+    "site": "https://maggieappleton.com/",
+    "domain": "maggieappleton.com"
+  },
+  {
+    "blog": "Marc Brooker",
+    "feed": "https://brooker.co.za/blog/atom.xml",
+    "title": "Correct Software II: What Went Wrong",
+    "url": "http://brooker.co.za/blog/2026/12/08/incorrectness.html",
+    "date": "2026-12-08T00:00:00+00:00",
+    "site": "https://brooker.co.za/blog/",
+    "domain": "brooker.co.za"
+  },
+  {
+    "blog": "Vitalik Buterin",
+    "feed": "https://vitalik.eth.limo/feed.xml",
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "url": "https://vitalik.ca/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+    "date": "2026-12-07T00:00:00+00:00",
+    "site": "https://vitalik.eth.limo/",
+    "domain": "vitalik.eth.limo"
+  },
+  {
+    "blog": "Jamie Brandon",
+    "feed": "https://www.scattered-thoughts.net/atom.xml",
+    "title": "A better description of lsm trees",
+    "url": "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/",
+    "date": "2026-12-06T00:00:00+00:00",
+    "site": "https://www.scattered-thoughts.net/",
+    "domain": "www.scattered-thoughts.net"
+  },
+  {
+    "blog": "Marc Brooker",
+    "feed": "https://brooker.co.za/blog/atom.xml",
+    "title": "Building Correct Systems Software",
+    "url": "http://brooker.co.za/blog/2026/11/30/correctness.html",
+    "date": "2026-11-30T00:00:00+00:00",
+    "site": "https://brooker.co.za/blog/",
+    "domain": "brooker.co.za"
+  },
+  {
+    "blog": "Vitalik Buterin",
+    "feed": "https://vitalik.eth.limo/feed.xml",
+    "title": "Contra Scott on SURA",
+    "url": "https://vitalik.ca/general/2026/11/28/contra_scott_on_sura.html",
+    "date": "2026-11-28T00:00:00+00:00",
+    "site": "https://vitalik.eth.limo/",
+    "domain": "vitalik.eth.limo"
+  },
+  {
+    "blog": "Vitalik Buterin",
+    "feed": "https://vitalik.eth.limo/feed.xml",
+    "title": "A shallow dive into open-source chip design",
+    "url": "https://vitalik.ca/general/2026/11/26/a_shallow_dive_into_open-source_chip_design.html",
+    "date": "2026-11-26T00:00:00+00:00",
+    "site": "https://vitalik.eth.limo/",
+    "domain": "vitalik.eth.limo"
+  },
+  {
+    "blog": "Matt Keeter",
+    "feed": "https://www.mattkeeter.com/atom.xml",
+    "title": "An O(N) representation for the Koch Snowflake",
+    "url": "https://mattkeeter.com/blog/2026-11-23-snowflake",
+    "date": "2026-11-23T00:00:00+00:00",
+    "site": "https://www.mattkeeter.com/",
+    "domain": "www.mattkeeter.com"
+  },
+  {
+    "blog": "Nikita Prokopov",
+    "feed": "https://tonsky.me/atom.xml",
+    "title": "Talk: Clojure, интерфейсы и потерянные смыслы @ Организованное программирование",
+    "url": "https://tonsky.me/talks/#2026-11-22",
+    "date": "2026-11-22T00:00:00+00:00",
+    "site": "https://tonsky.me/",
+    "domain": "tonsky.me"
+  },
+  {
+    "blog": "Max Bernstein",
+    "feed": "https://bernsteinbear.com/feed.xml",
+    "title": "Linear scan register allocation in Datalog",
+    "url": "https://bernsteinbear.com/blog/lsra-datalog/?utm_source=rss",
+    "date": "2026-11-21T00:00:00+00:00",
+    "site": "https://bernsteinbear.com/",
+    "domain": "bernsteinbear.com"
+  },
+  {
+    "blog": "Marc Brooker",
+    "feed": "https://brooker.co.za/blog/atom.xml",
+    "title": "Traffic mix matters",
+    "url": "http://brooker.co.za/blog/2026/11/18/workload-mix.html",
+    "date": "2026-11-18T00:00:00+00:00",
+    "site": "https://brooker.co.za/blog/",
+    "domain": "brooker.co.za"
+  },
+  {
+    "blog": "Maggie Appleton",
+    "feed": "https://maggieappleton.com/rss.xml",
+    "title": "Fortune Telling and Speculative Design",
+    "url": "https://maggieappleton.com/fortune-telling",
+    "date": "2026-11-04T00:00:00+00:00",
+    "site": "https://maggieappleton.com/",
+    "domain": "maggieappleton.com"
+  },
+  {
+    "blog": "Dan Luu",
+    "feed": "https://danluu.com/atom.xml",
+    "title": "Test/verification technique effectiveness with Astra",
+    "url": "https://danluu.com/astra-testing/",
+    "date": "2026-11-02T00:00:00+00:00",
+    "site": "https://danluu.com/",
+    "domain": "danluu.com"
+  },
+  {
+    "blog": "Aleksey Kladov",
+    "feed": "https://matklad.github.io/feed.xml",
+    "title": "Avoid Public Functions Calling Other Public Functions",
+    "url": "https://matklad.github.io/2026/10/29/pub-calls-pub.html",
+    "date": "2026-10-29T00:00:00+00:00",
+    "site": "https://matklad.github.io/",
+    "domain": "matklad.github.io"
+  },
+  {
+    "blog": "Max Slater",
+    "feed": "https://thenumb.at/index.xml",
+    "title": "Compile-Time Dependent Types",
+    "url": "https://thenumb.at/Syl-Intro/",
+    "date": "2026-10-25T00:00:00+00:00",
+    "site": "https://thenumb.at/",
+    "domain": "thenumb.at"
+  },
+  {
+    "blog": "Dan Luu",
+    "feed": "https://danluu.com/atom.xml",
+    "title": "“We should be more ambitious with the software we build”",
+    "url": "https://danluu.com/ambitious/",
+    "date": "2026-10-24T00:00:00+00:00",
+    "site": "https://danluu.com/",
+    "domain": "danluu.com"
+  },
+  {
+    "blog": "Evan Martin",
+    "feed": "https://neugierig.org/software/blog/atom.xml",
+    "title": "Theseus: DOS support and AI disassembly",
+    "url": "https://neugierig.org/software/blog/2026/10/theseus-dos-ai.html",
+    "date": "2026-10-22T00:00:00+00:00",
+    "site": "https://neugierig.org/software/blog/",
+    "domain": "neugierig.org"
+  },
+  {
+    "blog": "Evan Martin",
+    "feed": "https://neugierig.org/software/blog/atom.xml",
+    "title": "Converting YouTube performances to albums",
+    "url": "https://neugierig.org/software/blog/2026/10/taper.html",
+    "date": "2026-10-22T00:00:00+00:00",
+    "site": "https://neugierig.org/software/blog/",
+    "domain": "neugierig.org"
+  },
+  {
+    "blog": "Aleksey Kladov",
+    "feed": "https://matklad.github.io/feed.xml",
+    "title": "On Git Refs",
+    "url": "https://matklad.github.io/2026/10/07/git-ref.html",
+    "date": "2026-10-07T00:00:00+00:00",
+    "site": "https://matklad.github.io/",
+    "domain": "matklad.github.io"
+  },
+  {
+    "blog": "Evan Martin",
+    "feed": "https://neugierig.org/software/blog/atom.xml",
+    "title": "The guess and check pattern",
+    "url": "https://neugierig.org/software/blog/2026/10/guess-and-check.html",
+    "date": "2026-10-01T00:00:00+00:00",
+    "site": "https://neugierig.org/software/blog/",
+    "domain": "neugierig.org"
+  },
+  {
+    "blog": "Steve Klabnik",
+    "feed": "https://steveklabnik.com/feed.xml",
+    "title": "Arguing about arguments",
+    "url": "https://steveklabnik.com/writing/arguing-about-arguments/",
+    "date": "2026-09-21T00:00:00+00:00",
+    "site": "https://steveklabnik.com/",
+    "domain": "steveklabnik.com"
+  },
+  {
+    "blog": "Jamie Brandon",
+    "feed": "https://www.scattered-thoughts.net/atom.xml",
+    "title": "0061: i'm not a cat, artificial adventures, synthetic sagas, anthropic, sponsors",
+    "url": "https://www.scattered-thoughts.net/log/0061/",
+    "date": "2026-09-20T00:00:00+00:00",
+    "site": "https://www.scattered-thoughts.net/",
+    "domain": "www.scattered-thoughts.net"
+  },
+  {
+    "blog": "Jamie Brandon",
+    "feed": "https://www.scattered-thoughts.net/atom.xml",
+    "title": "Synthetic sagas",
+    "url": "https://www.scattered-thoughts.net/writing/synthetic-sagas/",
+    "date": "2026-09-20T00:00:00+00:00",
+    "site": "https://www.scattered-thoughts.net/",
+    "domain": "www.scattered-thoughts.net"
+  },
+  {
+    "blog": "Dan Luu",
+    "feed": "https://danluu.com/atom.xml",
+    "title": "There's no point at which turning your brain off will work",
+    "url": "https://danluu.com/brain-off/",
+    "date": "2026-09-18T00:00:00+00:00",
+    "site": "https://danluu.com/",
+    "domain": "danluu.com"
+  },
+  {
+    "blog": "Maggie Appleton",
+    "feed": "https://maggieappleton.com/rss.xml",
+    "title": "Planning with Agents: Divided Worlds, Boundary Objects, and Thicker Interfaces",
+    "url": "https://maggieappleton.com/planning-agents",
+    "date": "2026-09-14T00:00:00+00:00",
+    "site": "https://maggieappleton.com/",
+    "domain": "maggieappleton.com"
+  },
+  {
+    "blog": "Steve Klabnik",
+    "feed": "https://steveklabnik.com/feed.xml",
+    "title": "So, what happened to my Claude Code series?",
+    "url": "https://steveklabnik.com/writing/so-what-happened-to-my-claude-code-series/",
+    "date": "2026-09-02T00:00:00+00:00",
+    "site": "https://steveklabnik.com/",
+    "domain": "steveklabnik.com"
+  },
+  {
+    "blog": "Steven Wittens",
+    "feed": "https://acko.net/atom.xml",
+    "title": "Curvature Beziers",
+    "url": "https://acko.net/blog/curvature-beziers/",
+    "date": "2026-08-15T22:00:00+00:00",
+    "site": "https://acko.net/",
+    "domain": "acko.net"
+  },
+  {
+    "blog": "Andrew Kelley",
+    "feed": "https://andrewkelley.me/rss.xml",
+    "title": "Don't Take the Black Pill (Text Adaptation)",
+    "url": "https://andrewkelley.me/post/dont-take-black-pill.html",
+    "date": "2026-07-31T17:59:33+00:00",
+    "site": "https://andrewkelley.me/",
+    "domain": "andrewkelley.me"
+  },
+  {
+    "blog": "Salvatore Sanfilippo",
+    "feed": "https://www.antirez.com/rss",
+    "title": "The real AI risk is inside the labs",
+    "url": "http://antirez.com/news/172",
+    "date": "2026-07-28T09:00:11+00:00",
+    "site": "https://www.antirez.com/",
+    "domain": "www.antirez.com"
+  },
+  {
+    "blog": "Salvatore Sanfilippo",
+    "feed": "https://www.antirez.com/rss",
+    "title": "Being Linux Torvalds",
+    "url": "http://antirez.com/news/171",
+    "date": "2026-07-25T11:20:55+00:00",
+    "site": "https://www.antirez.com/",
+    "domain": "www.antirez.com"
+  },
+  {
+    "blog": "Salvatore Sanfilippo",
+    "feed": "https://www.antirez.com/rss",
+    "title": "Not just development, distribution of software may change as well",
+    "url": "http://antirez.com/news/170",
+    "date": "2026-07-22T14:52:39+00:00",
+    "site": "https://www.antirez.com/",
+    "domain": "www.antirez.com"
+  },
+  {
+    "blog": "Nikita Prokopov",
+    "feed": "https://tonsky.me/atom.xml",
+    "title": "Logo: Squawkbox",
+    "url": "https://tonsky.me/design/#2026-07-squawkbox",
+    "date": "2026-07-14T00:00:00+00:00",
+    "site": "https://tonsky.me/",
+    "domain": "tonsky.me"
+  },
+  {
+    "blog": "Andrew Kelley",
+    "feed": "https://andrewkelley.me/rss.xml",
+    "title": "My Thoughts on the Bun Rust Rewrite",
+    "url": "https://andrewkelley.me/post/my-thoughts-bun-rust-rewrite.html",
+    "date": "2026-07-09T04:56:58+00:00",
+    "site": "https://andrewkelley.me/",
+    "domain": "andrewkelley.me"
+  },
+  {
+    "blog": "notgull",
+    "feed": "https://notgull.net/feed.xml",
+    "title": "The Narrativistics of Deltarune",
+    "url": "http://notgull.net/deltarune-narrativistics/",
+    "date": "2026-07-02T00:00:00+00:00",
+    "site": "https://notgull.net/",
+    "domain": "notgull.net"
+  },
+  {
+    "blog": "notgull",
+    "feed": "https://notgull.net/feed.xml",
+    "title": "How *Backrooms* Incarnates the Psychology of an Abuser",
+    "url": "http://notgull.net/backrooms-analysis/",
+    "date": "2026-07-01T00:00:00+00:00",
+    "site": "https://notgull.net/",
+    "domain": "notgull.net"
+  },
+  {
+    "blog": "notgull",
+    "feed": "https://notgull.net/feed.xml",
+    "title": "Go for a swim; it’ll help",
+    "url": "http://notgull.net/go-for-a-swim/",
+    "date": "2026-06-25T00:00:00+00:00",
+    "site": "https://notgull.net/",
+    "domain": "notgull.net"
+  },
+  {
+    "blog": "Nikita Prokopov",
+    "feed": "https://tonsky.me/atom.xml",
+    "title": "Every Frame Perfect",
+    "url": "https://tonsky.me/blog/every-frame-perfect/",
+    "date": "2026-06-13T00:00:00+00:00",
+    "site": "https://tonsky.me/",
+    "domain": "tonsky.me"
+  },
+  {
+    "blog": "Steven Wittens",
+    "feed": "https://acko.net/atom.xml",
+    "title": "The L in \"LLM\" Stands for Lying",
+    "url": "https://acko.net/blog/the-l-in-llm-stands-for-lying/",
+    "date": "2026-03-03T23:00:00+00:00",
+    "site": "https://acko.net/",
+    "domain": "acko.net"
+  },
+  {
+    "blog": "Bob Nystrom",
+    "feed": "https://journal.stuffwithstuff.com/atom.xml",
+    "title": "The Value of Things",
+    "url": "http://journal.stuffwithstuff.com/2026/01/24/the-value-of-things/",
+    "date": "2026-01-24T08:00:00+00:00",
+    "site": "https://journal.stuffwithstuff.com/",
+    "domain": "journal.stuffwithstuff.com"
+  },
+  {
+    "blog": "Russ Cox",
+    "feed": "https://research.swtch.com/feed.atom",
+    "title": "Fast Unrounded Scaling: Proof by Ivy",
+    "url": "https://research.swtch.com/fp-proof",
+    "date": "2026-01-19T21:46:00+00:00",
+    "site": "https://research.swtch.com/",
+    "domain": "research.swtch.com"
+  },
+  {
+    "blog": "Russ Cox",
+    "feed": "https://research.swtch.com/feed.atom",
+    "title": "Floating-Point Printing and Parsing Can Be Simple And Fast",
+    "url": "https://research.swtch.com/fp",
+    "date": "2026-01-19T21:45:00+00:00",
+    "site": "https://research.swtch.com/",
+    "domain": "research.swtch.com"
+  },
+  {
+    "blog": "Russ Cox",
+    "feed": "https://research.swtch.com/feed.atom",
+    "title": "Pulling a New Proof from Knuth’s Fixed-Point Printer",
+    "url": "https://research.swtch.com/fp-knuth",
+    "date": "2026-01-10T14:00:00+00:00",
+    "site": "https://research.swtch.com/",
+    "domain": "research.swtch.com"
+  },
+  {
+    "blog": "Andrew Kelley",
+    "feed": "https://andrewkelley.me/rss.xml",
+    "title": "Zig's New Async I/O (Text Version)",
+    "url": "https://andrewkelley.me/post/zig-new-async-io-text-version.html",
+    "date": "2025-10-29T18:44:33+00:00",
+    "site": "https://andrewkelley.me/",
+    "domain": "andrewkelley.me"
+  },
+  {
+    "blog": "Steven Wittens",
+    "feed": "https://acko.net/atom.xml",
+    "title": "HTML is Dead, Long Live HTML",
+    "url": "https://acko.net/blog/html-is-dead-long-live-html/",
+    "date": "2025-08-05T22:00:00+00:00",
+    "site": "https://acko.net/",
+    "domain": "acko.net"
+  },
+  {
+    "blog": "Max Slater",
+    "feed": "https://thenumb.at/index.xml",
+    "title": "Monte Carlo Crash Course",
+    "url": "https://thenumb.at/QMC/",
+    "date": "2025-08-02T00:00:00+00:00",
+    "site": "https://thenumb.at/",
+    "domain": "thenumb.at"
+  },
+  {
+    "blog": "Bob Nystrom",
+    "feed": "https://journal.stuffwithstuff.com/atom.xml",
+    "title": "Setting Up an SDL3 Mac App in XCode 16",
+    "url": "http://journal.stuffwithstuff.com/2025/07/13/setting-up-an-sdl3-mac-app-in-xcode-16/",
+    "date": "2025-07-13T07:00:00+00:00",
+    "site": "https://journal.stuffwithstuff.com/",
+    "domain": "journal.stuffwithstuff.com"
+  },
+  {
+    "blog": "Max Slater",
+    "feed": "https://thenumb.at/index.xml",
+    "title": "Monte Carlo Crash Course",
+    "url": "https://thenumb.at/Rendering/",
+    "date": "2025-04-19T00:00:00+00:00",
+    "site": "https://thenumb.at/",
+    "domain": "thenumb.at"
+  },
+  {
+    "blog": "withoutboats",
+    "feed": "https://without.boats/index.xml",
+    "title": "Generators with UnpinCell",
+    "url": "https://without.boats/blog/generators-with-unpin-cell/",
+    "date": "2024-10-25T00:00:00+00:00",
+    "site": "https://without.boats/",
+    "domain": "without.boats"
+  },
+  {
+    "blog": "withoutboats",
+    "feed": "https://without.boats/index.xml",
+    "title": "UnpinCell",
+    "url": "https://without.boats/blog/unpin-cell/",
+    "date": "2024-10-16T00:00:00+00:00",
+    "site": "https://without.boats/",
+    "domain": "without.boats"
+  },
+  {
+    "blog": "Evan Miller",
+    "feed": "https://www.evanmiller.org/news.xml",
+    "title": "Likelihood-ratio inference on differences in quantiles",
+    "url": "https://arxiv.org/abs/2401.10233",
+    "date": "2024-08-05T10:15:00+00:00",
+    "site": "https://evanmiller.org/",
+    "domain": "evanmiller.org"
+  },
+  {
+    "blog": "withoutboats",
+    "feed": "https://without.boats/index.xml",
+    "title": "Pinned places",
+    "url": "https://without.boats/blog/pinned-places/",
+    "date": "2024-07-23T00:00:00+00:00",
+    "site": "https://without.boats/",
+    "domain": "without.boats"
+  },
+  {
+    "blog": "Evan Miller",
+    "feed": "https://www.evanmiller.org/news.xml",
+    "title": "Attention Is Off By One",
+    "url": "https://www.evanmiller.org/attention-is-off-by-one.html",
+    "date": "2023-07-24T16:05:00+00:00",
+    "site": "https://evanmiller.org/",
+    "domain": "evanmiller.org"
+  },
+  {
+    "blog": "Evan Miller",
+    "feed": "https://www.evanmiller.org/news.xml",
+    "title": "Formulas for Bootstrapping Sample Medians",
+    "url": "https://www.evanmiller.org/bootstrapping-sample-medians.html",
+    "date": "2022-09-09T14:05:00+00:00",
+    "site": "https://evanmiller.org/",
+    "domain": "evanmiller.org"
+  },
+  {
+    "blog": "Gwern",
+    "feed": "https://gwern.substack.com/feed",
+    "title": "May 2021 Gwern.net Newsletter",
+    "url": "https://gwern.substack.com/p/may-2021-gwernnet-newsletter",
+    "date": "2021-06-11T14:16:22+00:00",
+    "site": "https://gwern.net/",
+    "domain": "gwern.net"
+  },
+  {
+    "blog": "Gwern",
+    "feed": "https://gwern.substack.com/feed",
+    "title": "April 2021 newsletter",
+    "url": "https://gwern.substack.com/p/april-2021-newsletter",
+    "date": "2021-06-03T15:45:24+00:00",
+    "site": "https://gwern.net/",
+    "domain": "gwern.net"
+  },
+  {
+    "blog": "Gwern",
+    "feed": "https://gwern.substack.com/feed",
+    "title": "March 2021 Gwern.net Newsletter",
+    "url": "https://gwern.substack.com/p/march-2021-gwernnet-newsletter",
+    "date": "2021-04-06T15:31:01+00:00",
+    "site": "https://gwern.net/",
+    "domain": "gwern.net"
+  },
+  {
+    "blog": "Casey Muratori",
+    "feed": "https://caseymuratori.com/blog_atom.rss",
+    "title": "Printing Presses Are Giant GPUs",
+    "url": "https://caseymuratori.com/blog_0038",
+    "date": "2020-04-28T00:00:00+00:00",
+    "site": "https://caseymuratori.com/blog",
+    "domain": "caseymuratori.com"
+  },
+  {
+    "blog": "Casey Muratori",
+    "feed": "https://caseymuratori.com/blog_atom.rss",
+    "title": "Jittering Fonts in Photoshop with Prime Pussify",
+    "url": "https://caseymuratori.com/blog_0037",
+    "date": "2020-04-18T00:00:00+00:00",
+    "site": "https://caseymuratori.com/blog",
+    "domain": "caseymuratori.com"
+  },
+  {
+    "blog": "Casey Muratori",
+    "feed": "https://caseymuratori.com/blog_atom.rss",
+    "title": "Stable Filtering  -  Part 2",
+    "url": "https://caseymuratori.com/blog_0036",
+    "date": "2019-03-25T00:00:00+00:00",
+    "site": "https://caseymuratori.com/blog",
+    "domain": "caseymuratori.com"
+  }
+]

@@ -20,7 +20,7 @@ from urllib.request import urlopen, Request
 from html.parser import HTMLParser
 
 REPO = Path(__file__).parent
-READINGS_JSON = REPO / "readings.json"
+READINGS_JSON = REPO / "data" / "readings.json"
 
 
 def get_date_slug():
